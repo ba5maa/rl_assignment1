@@ -1,0 +1,54 @@
+------------------------------------
+
+Virtual Environments
+
+------------------------------------
+
+Ignore the virtual environment folder
+
+venv/
+.venv/
+env/
+.env/
+
+------------------------------------
+
+Jupyter Notebook
+
+------------------------------------
+
+Ignore checkpoint files
+
+.ipynb_checkpoints/
+
+------------------------------------
+
+Python
+
+------------------------------------
+
+Ignore Python cache files
+
+pycache/
+*.py[cod]
+*$py.class
+
+------------------------------------
+
+Project-Specific (Your Files)
+
+------------------------------------
+
+Ignore the folder created by RecordVideo
+
+videos/
+
+------------------------------------
+
+IDE/Editor files
+
+------------------------------------
+
+.vscode/
+.idea/
+*.DS_Store
